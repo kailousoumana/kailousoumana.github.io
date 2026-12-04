@@ -55,26 +55,6 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    category: 'Mobile Money & Microservices',
-    status: '2026 · Prototype, hors production',
-    statusTone: 'warn',
-    title: 'Prototype de plateforme de monnaie électronique et de services financiers digitaux',
-    context: 'Prototype proposé par Dev4Smart à un opérateur de télécommunications',
-    role: 'Ingénieur Backend & DevOps',
-    description:
-      'Prototype de plateforme de mobile money et de services financiers digitaux organisée en 13 microservices.',
-    bullets: [
-      'Cœur financier en <strong>Spring Boot (Java)</strong> avec grand livre en partie double, orchestration en <strong>NestJS</strong> et inférence IA pour la vérification d\'identité en <strong>FastAPI</strong>.',
-      'Événements distribués avec <strong>Kafka</strong> (patron Outbox), migrations <strong>Flyway</strong>, authentification <strong>Keycloak</strong> (OpenID Connect, JWT RS256) et gestion des secrets avec <strong>HashiCorp Vault</strong>.',
-      'Pipeline <strong>GitLab CI/CD</strong> en six étapes (contrôles DevSecOps <strong>Gitleaks</strong> et <strong>Kubeconform</strong>), images Docker immuables et manifestes <strong>Kubernetes (Kustomize, NetworkPolicies)</strong>.',
-    ],
-    stats: [
-      { value: '13', label: 'Microservices' },
-      { value: '6 étapes', label: 'Pipeline CI/CD' },
-    ],
-    tech: ['Spring Boot (Java)', 'NestJS', 'FastAPI', 'Apache Kafka', 'PostgreSQL', 'Flyway', 'Keycloak', 'HashiCorp Vault', 'Kubernetes (Kustomize)', 'GitLab CI/CD', 'Docker'],
-  },
-  {
     category: 'Fintech & Biométrie KYC',
     status: 'Depuis janv. 2025 · En production',
     statusTone: 'ok',
@@ -95,6 +75,26 @@ export const projects: Project[] = [
     ],
     tech: ['NestJS', 'Spring Boot', 'Angular', 'FastAPI', 'PostgreSQL', 'MySQL', 'Redis', 'GitLab CI/CD', 'Docker', 'PM2', 'Nginx'],
     links: [{ href: 'https://smartpay.ne', label: 'smartpay.ne' }],
+  },
+  {
+    category: 'Mobile Money & Microservices',
+    status: '2026 · Prototype, hors production',
+    statusTone: 'warn',
+    title: 'Prototype de plateforme de monnaie électronique et de services financiers digitaux',
+    context: 'Prototype proposé par Dev4Smart à un opérateur de télécommunications',
+    role: 'Ingénieur Backend & DevOps',
+    description:
+      'Prototype de plateforme de mobile money et de services financiers digitaux organisée en 13 microservices.',
+    bullets: [
+      'Cœur financier en <strong>Spring Boot (Java)</strong> avec grand livre en partie double, orchestration en <strong>NestJS</strong> et inférence IA pour la vérification d\'identité en <strong>FastAPI</strong>.',
+      'Événements distribués avec <strong>Kafka</strong> (patron Outbox), migrations <strong>Flyway</strong>, authentification <strong>Keycloak</strong> (OpenID Connect, JWT RS256) et gestion des secrets avec <strong>HashiCorp Vault</strong>.',
+      'Pipeline <strong>GitLab CI/CD</strong> en six étapes (contrôles DevSecOps <strong>Gitleaks</strong> et <strong>Kubeconform</strong>), images Docker immuables et manifestes <strong>Kubernetes (Kustomize, NetworkPolicies)</strong>.',
+    ],
+    stats: [
+      { value: '13', label: 'Microservices' },
+      { value: '6 étapes', label: 'Pipeline CI/CD' },
+    ],
+    tech: ['Spring Boot (Java)', 'NestJS', 'FastAPI', 'Apache Kafka', 'PostgreSQL', 'Flyway', 'Keycloak', 'HashiCorp Vault', 'Kubernetes (Kustomize)', 'GitLab CI/CD', 'Docker'],
   },
   {
     category: 'Secteur pastoral & Agritech · Web & Mobile',
@@ -154,7 +154,7 @@ export const otherProjects: OtherProject[] = [
     domain: 'Institution financière',
     title: 'SAHFI SA — Société Sahélienne de Financement',
     role: 'Ingénieur Full-Stack Symfony',
-    description: 'Portail institutionnel moderne avec espace client sécurisé et optimisation du référencement naturel (SEO).',
+    description: 'Portail institutionnel avec espace client sécurisé et architecture optimisée pour le référencement naturel (SEO).',
     tech: ['Symfony', 'Twig', 'SEO'],
     links: [{ href: 'https://www.sahfi.net', label: 'sahfi.net' }],
   },
@@ -239,8 +239,8 @@ export const degrees = [
 ];
 
 export const languages = [
-  {badge: 'Usage courant & professionnel', title: 'Français', text: 'Excellent niveau : lu, écrit et parlé.',},
+  { badge: 'Usage courant & professionnel', title: 'Français', text: 'Excellent niveau : lu, écrit et parlé.', },
   { badge: 'Usage technique', title: 'Anglais', text: 'Bon niveau : lu, écrit et parlé.',},
-  { badge: 'Langue locale', title: 'Zarma', text: 'Excellent niveau à l\'oral et en lecture, bon niveau à l\'écrit',},
+  { badge: 'Langue locale', title: 'Zarma', text: 'Excellent niveau à l\'oral et en lecture, bon niveau à l\'écrit.', },
   { badge: 'Langue locale', title: 'Haoussa', text: 'Bon niveau : lu, écrit et parlé.',},
 ];
