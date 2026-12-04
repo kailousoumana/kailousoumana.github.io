@@ -5,7 +5,7 @@ export const site = {
   name: 'Soumana Kailou Soumailou',
   initials: 'SK',
   role: 'Ingénieur Logiciel & DevOps',
-  tagline: 'Ingénieur Logiciel & DevOps — Backend, Fintech & Solutions IA',
+  tagline: 'Ingénieur Logiciel & DevOps — Backend, Exploitation, Fintech & IA',
   location: 'Niamey, Niger',
   employer: 'Dev4Smart',
   email: 'soumailou.kailou@gmail.com',
@@ -17,7 +17,7 @@ export const site = {
   cv: '/CV_SOUMAILOU_SOUMANA.pdf',
   cvDownloadName: 'CV_Soumana_Kailou_Soumailou.pdf',
   description:
-    "Ingénieur logiciel à Niamey : API et microservices (Spring Boot, NestJS, FastAPI), Angular, CI/CD GitLab, sécurité (OAuth2, JWT) et IA appliquée au KYC. Projets et CV.",
+      "Ingénieur logiciel à Niamey : API et microservices (Spring Boot, NestJS, FastAPI), Angular, CI/CD GitLab, sécurité (OAuth2, JWT) et IA appliquée au KYC. Projets et CV.",
   ogImage: '/og.png',
 };
 
@@ -30,12 +30,12 @@ export const nav = [
 ];
 
 export const heroIntro =
-  "Ingénieur en génie logiciel (<strong>Master, Bac+5</strong>), j'ai plus de deux ans d'expérience dans le développement d'applications pour la fintech, les télécoms et les systèmes métiers. Je conçois et déploie des architectures backend (<strong>Spring Boot, NestJS, FastAPI, Symfony</strong>) et des interfaces web (<strong>Angular</strong>), avec des pipelines <strong>GitLab CI/CD</strong> et la conteneurisation <strong>Docker</strong> (<strong>Kubernetes</strong> en environnements local et de test). J'intègre des briques d'IA (OCR, reconnaissance faciale, détection de vivacité) dans des plateformes financières et de paiement, dont SmartPay NE en production.";
+    "Ingénieur en génie logiciel (<strong>Master, Bac+5</strong>), j'ai plus de deux ans d'expérience dans le développement et l'exploitation de plateformes en production (fintech, télécoms, systèmes métiers). Je conçois et déploie des architectures backend (<strong>Spring Boot, NestJS, FastAPI, Symfony</strong>) et des interfaces web (<strong>Angular</strong>), avec des pipelines <strong>GitLab CI/CD</strong>, la conteneurisation <strong>Docker</strong> (<strong>Kubernetes</strong> en environnements local et de test), la <strong>supervision des services</strong> et le <strong>déploiement sans interruption</strong>. J'intègre également des briques d'IA (OCR, reconnaissance faciale, détection de vivacité) sur des plateformes actives, dont SmartPay NE.";
 
 // Les chiffres de production d'abord ; le prototype est clairement identifié comme tel.
 export const heroMetrics = [
   { value: '+200 000', label: 'Recharges traitées (SmartPay NE)' },
-  { value: '6 plateformes', label: 'En production chez Dev4Smart' },
+  { value: '6 plateformes web', label: 'Déployées en prod (Dev4Smart)' },
   { value: '13 microservices', label: 'Prototype hors production' },
 ];
 
@@ -62,7 +62,7 @@ export const projects: Project[] = [
     context: 'Dev4Smart',
     role: 'Ingénieur Full-Stack & DevOps',
     description:
-      "Plateforme de paiement électronique et de vérification d'identité (KYC) pour le Niger et l'UEMOA : recharge, cash-in et cash-out, encaissement, cagnotte, e-commerce et restauration.",
+        "Plateforme de paiement électronique et de vérification d'identité (KYC) pour le Niger et l'UEMOA : recharge, cash-in et cash-out, encaissement, cagnotte, e-commerce et restauration.",
     bullets: [
       'Développement du backend (<strong>NestJS, Spring Boot</strong>) et intégration des passerelles Mobile Money (Airtel, Moov, Zamani, Nita, Amana) et cartes bancaires.',
       'Portail web et console d\'administration en <strong>Angular</strong> (tableaux de bord analytiques, supervision KYC / IA, contrôle d\'accès RBAC).',
@@ -84,7 +84,7 @@ export const projects: Project[] = [
     context: 'Prototype proposé par Dev4Smart à un opérateur de télécommunications',
     role: 'Ingénieur Backend & DevOps',
     description:
-      'Prototype de plateforme de mobile money et de services financiers digitaux organisée en 13 microservices.',
+        'Prototype de plateforme de mobile money et de services financiers digitaux organisée en 13 microservices.',
     bullets: [
       'Cœur financier en <strong>Spring Boot (Java)</strong> avec grand livre en partie double, orchestration en <strong>NestJS</strong> et inférence IA pour la vérification d\'identité en <strong>FastAPI</strong>.',
       'Événements distribués avec <strong>Kafka</strong> (patron Outbox), migrations <strong>Flyway</strong>, authentification <strong>Keycloak</strong> (OpenID Connect, JWT RS256) et gestion des secrets avec <strong>HashiCorp Vault</strong>.',
@@ -102,9 +102,9 @@ export const projects: Project[] = [
     statusTone: 'ok',
     title: 'Plateformes numériques pour le secteur pastoral (Proxilait & Dairy EduTech)',
     context: 'Dev4Smart · Financement ENABEL (projet Reel Mahita)',
-    role: 'Ingénieur Services Digitaux, Backend & Déploiement',
+    role: 'Ingénieur Web, Backend & Déploiement',
     description:
-      'Conception, développement et mise en production des deux plateformes web et mobile réalisées pour les entrepreneures lauréates du hackathon pastoral 2024 : Proxilait (entreprise Amansi) et Dairy EduTech.',
+        'Conception, développement et mise en production des deux plateformes web et mobile réalisées pour les entrepreneures lauréates du hackathon pastoral 2024 : Proxilait (entreprise Amansi) et Dairy EduTech.',
     bullets: [
       '<strong>Proxilait (entreprise Amansi)</strong> : digitalisation de la chaîne de valeur laitière, de la collecte à la distribution. Backend (monolithe <strong>NestJS / MySQL</strong> et microservices <strong>Spring Boot / PostgreSQL</strong>) et portail web d\'administration en <strong>Angular</strong>.',
       '<strong>Dairy EduTech</strong> : plateforme de formation en ligne pour la filière laitière (cours interactifs, quiz, suivi des apprenants, certification). Backend et API REST en <strong>NestJS</strong> et <strong>MySQL</strong>.',
@@ -137,7 +137,7 @@ export const otherProjects: OtherProject[] = [
     title: 'CVthèque — Université Abdou Moumouni',
     role: 'Ingénieur Full-Stack Symfony',
     description:
-      "Plateforme de valorisation et de visibilité des enseignants-chercheurs de l'Université Abdou Moumouni de Niamey : publications, projets et parcours académiques.",
+        "Plateforme de valorisation et de visibilité des enseignants-chercheurs de l'Université Abdou Moumouni de Niamey : publications, projets et parcours académiques.",
     tech: ['Symfony', 'Twig'],
     links: [{ href: 'https://www.cvtheque.uam.edu.ne', label: 'cvtheque.uam.edu.ne' }],
   },
@@ -146,7 +146,7 @@ export const otherProjects: OtherProject[] = [
     title: 'Presses Universitaires — Université Abdou Moumouni',
     role: 'Ingénieur Full-Stack Symfony',
     description:
-      "Système de publication scientifique numérique de l'Université Abdou Moumouni : soumission des travaux, révision par les pairs, workflow éditorial et archivage.",
+        "Système de publication scientifique numérique de l'Université Abdou Moumouni : soumission des travaux, révision par les pairs, workflow éditorial et archivage.",
     tech: ['Symfony', 'Twig', 'Symfony Workflow'],
     links: [{ href: 'https://www.presses.uam.edu.ne', label: 'presses.uam.edu.ne' }],
   },
