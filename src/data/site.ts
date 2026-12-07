@@ -227,7 +227,7 @@ export const degrees = [
   {
     badge: '2018-2021, Bac+3',
     title: 'Licence 3 en génie logiciel',
-    text: "École Supérieure des Télécommunications (EST, aujourd'hui ESCEP-Niger), Niamey",
+    text: "École Supérieure des Télécommunications (EST), Niamey",
   },
 ];
 
