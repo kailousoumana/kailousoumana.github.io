@@ -10,7 +10,7 @@ const year = new Date().getFullYear();
       <span class="inline-flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-[10px] bg-gradient-to-br from-[#1b4677] to-[#0f2847] text-[0.92rem] font-extrabold tracking-wide text-white shadow-[0_3px_10px_rgba(0,0,0,0.35)] ring-1 ring-inset ring-white/20" aria-hidden="true">{site.initials}</span>
       <div>
         <strong class="block text-[0.98rem] text-white">{site.name}</strong>
-        <p class="text-[0.84rem]">{site.role} · {site.location}</p>
+        <p class="text-[0.84rem]">{site.role}, {site.location}</p>
       </div>
     </div>
     <div class="flex gap-[22px] text-[0.9rem]">
@@ -33,7 +33,6 @@ const year = new Date().getFullYear();
 </footer>
 
 <script>
-  // Le bouton n'apparaît qu'après un défilement significatif
   const toTop = document.getElementById('to-top');
   const update = () => {
     const show = window.scrollY > 600;

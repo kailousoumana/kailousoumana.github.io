@@ -13,10 +13,7 @@ const box = 'flex items-center gap-4 rounded-2xl border border-line bg-card px-6
 
 <section id="contact" class="section-soft">
   <div class="wrap">
-    <SectionHead
-      index="05 · Coordonnées"
-      title="Contact direct"
-    />
+    <SectionHead title="Contact direct" />
 
     <div class="grid grid-cols-1 gap-[18px] md:grid-cols-2">
       {cards.map((c) => (
@@ -42,8 +39,8 @@ const box = 'flex items-center gap-4 rounded-2xl border border-line bg-card px-6
         <div>
           <span class="mb-0.5 block text-[0.76rem] font-semibold uppercase tracking-[0.07em] text-muted">Localisation & Réseaux</span>
           <strong class="text-[0.98rem] text-ink [overflow-wrap:anywhere]">
-            {site.location} ·
-            <a href={site.linkedin} target="_blank" rel="noopener noreferrer" class="text-brand hover:underline">LinkedIn</a> ·
+            {site.location} /
+            <a href={site.linkedin} target="_blank" rel="noopener noreferrer" class="text-brand hover:underline">LinkedIn</a> /
             <a href={site.github} target="_blank" rel="noopener noreferrer" class="text-brand hover:underline">GitHub</a>
           </strong>
         </div>

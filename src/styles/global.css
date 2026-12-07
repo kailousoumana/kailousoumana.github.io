@@ -1,9 +1,7 @@
 @import "tailwindcss";
 
-/* Le mode sombre suit la classe .dark posée sur <html> (bouton + préférence système) */
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* Identité visuelle conservée : bleu marine exécutif + ardoise, avec mode sombre */
 :root {
   --bg: #ffffff;
   --bg-soft: #f6f8fb;

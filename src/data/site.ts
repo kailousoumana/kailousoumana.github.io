@@ -1,11 +1,9 @@
-// Toutes les données du portfolio sont ici : modifiez ce fichier, pas les composants.
-
 export const site = {
   url: 'https://kailousoumana.github.io/',
   name: 'Soumana Kailou Soumailou',
   initials: 'SK',
   role: 'Ingénieur Logiciel & DevOps',
-  tagline: 'Ingénieur Logiciel & DevOps — Backend, Exploitation, Fintech & IA',
+  tagline: 'Ingénieur Logiciel & DevOps (Backend, Exploitation, Fintech & IA)',
   location: 'Niamey, Niger',
   employer: 'Dev4Smart',
   email: 'soumailou.kailou@gmail.com',
@@ -32,7 +30,6 @@ export const nav = [
 export const heroIntro =
     "Ingénieur en génie logiciel (<strong>Master, Bac+5</strong>), j'ai plus de deux ans d'expérience dans le développement et l'exploitation de plateformes en production (fintech, télécoms, systèmes métiers). Je conçois et déploie des architectures backend (<strong>Spring Boot, NestJS, FastAPI, Symfony</strong>) et des interfaces web (<strong>Angular</strong>), avec des pipelines <strong>GitLab CI/CD</strong>, la conteneurisation <strong>Docker</strong> (<strong>Kubernetes</strong> en environnements local et de test), la <strong>supervision des services</strong> et le <strong>déploiement sans interruption</strong>. J'intègre également des briques d'IA (OCR, reconnaissance faciale, détection de vivacité) sur des plateformes actives, dont SmartPay NE.";
 
-// Les chiffres de production d'abord ; le prototype est clairement identifié comme tel.
 export const heroMetrics = [
   { value: '+200 000', label: 'Recharges traitées (SmartPay NE)' },
   { value: '6 plateformes web', label: 'Déployées en prod (Dev4Smart)' },
@@ -56,7 +53,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     category: 'Fintech & Biométrie KYC',
-    status: 'Depuis janv. 2025 · En production',
+    status: 'En production (depuis janv. 2025)',
     statusTone: 'ok',
     title: 'SmartPay NE',
     context: 'Dev4Smart',
@@ -78,9 +75,9 @@ export const projects: Project[] = [
   },
   {
     category: 'Mobile Money & Microservices',
-    status: '2026 · Prototype, hors production',
+    status: 'Prototype, hors production (2026)',
     statusTone: 'warn',
-    title: 'Prototype de plateforme de monnaie électronique et de services financiers digitaux',
+    title: 'Plateforme Mobile Money (prototype)',
     context: 'Prototype proposé par Dev4Smart à un opérateur de télécommunications',
     role: 'Ingénieur Backend & DevOps',
     description:
@@ -97,11 +94,11 @@ export const projects: Project[] = [
     tech: ['Spring Boot (Java)', 'NestJS', 'FastAPI', 'Apache Kafka', 'PostgreSQL', 'Flyway', 'Keycloak', 'HashiCorp Vault', 'Kubernetes (Kustomize)', 'GitLab CI/CD', 'Docker'],
   },
   {
-    category: 'Secteur pastoral & Agritech · Web & Mobile',
-    status: '2025 – 2026 · En production',
+    category: 'Secteur pastoral & Agritech',
+    status: 'En production (2025-2026)',
     statusTone: 'ok',
     title: 'Plateformes numériques pour le secteur pastoral (Proxilait & Dairy EduTech)',
-    context: 'Dev4Smart · Financement ENABEL (projet Reel Mahita)',
+    context: 'Dev4Smart, financement ENABEL (projet Reel Mahita)',
     role: 'Ingénieur Web, Backend & Déploiement',
     description:
         'Conception, développement et mise en production des deux plateformes web et mobile réalisées pour les entrepreneures lauréates du hackathon pastoral 2024 : Proxilait (entreprise Amansi) et Dairy EduTech.',
@@ -134,7 +131,7 @@ export type OtherProject = {
 export const otherProjects: OtherProject[] = [
   {
     domain: 'Enseignement supérieur',
-    title: 'CVthèque — Université Abdou Moumouni',
+    title: 'CVthèque, Université Abdou Moumouni',
     role: 'Ingénieur Full-Stack Symfony',
     description:
         "Plateforme de valorisation et de visibilité des enseignants-chercheurs de l'Université Abdou Moumouni de Niamey : publications, projets et parcours académiques.",
@@ -143,7 +140,7 @@ export const otherProjects: OtherProject[] = [
   },
   {
     domain: 'Publication scientifique',
-    title: 'Presses Universitaires — Université Abdou Moumouni',
+    title: 'Presses Universitaires, Université Abdou Moumouni',
     role: 'Ingénieur Full-Stack Symfony',
     description:
         "Système de publication scientifique numérique de l'Université Abdou Moumouni : soumission des travaux, révision par les pairs, workflow éditorial et archivage.",
@@ -152,9 +149,9 @@ export const otherProjects: OtherProject[] = [
   },
   {
     domain: 'Institution financière',
-    title: 'SAHFI SA — Société Sahélienne de Financement',
+    title: 'SAHFI SA (Société Sahélienne de Financement)',
     role: 'Ingénieur Full-Stack Symfony',
-    description: 'Portail institutionnel avec espace client sécurisé et architecture optimisée pour le référencement naturel (SEO).',
+    description: 'Portail institutionnel avec espace client sécurisé et optimisation SEO.',
     tech: ['Symfony', 'Twig', 'SEO'],
     links: [{ href: 'https://www.sahfi.net', label: 'sahfi.net' }],
   },
@@ -201,10 +198,6 @@ export const experience = [
   },
 ];
 
-// Niveau = contexte d'usage réel, pas un auto-classement :
-//  prod   : utilisé sur une plateforme en production (SmartPay NE, plateformes ENABEL, sites institutionnels)
-//  proto  : utilisé sur le prototype Mobile Money ou en labo (local / test)
-//  notion : connaissances en cours d'acquisition, sans mise en production
 export type Level = 'prod' | 'proto' | 'notion';
 
 export const levelLegend: { level: Level; label: string }[] = [
@@ -227,20 +220,20 @@ export const notions: string[] = ['Oracle Database & PL/SQL', 'GitHub Actions', 
 
 export const degrees = [
   {
-    badge: '2021 – 2023 · Bac+5',
+    badge: '2021-2023, Bac+5',
     title: 'Master en génie logiciel',
-    text: 'ESCEP-Niger — École Supérieure des Communications Électroniques et de la Poste (ex-EST), Niamey',
+    text: 'ESCEP-Niger, École Supérieure des Communications Électroniques et de la Poste (ex-EST), Niamey',
   },
   {
-    badge: '2018 – 2021 · Bac+3',
+    badge: '2018-2021, Bac+3',
     title: 'Licence 3 en génie logiciel',
     text: "École Supérieure des Télécommunications (EST, aujourd'hui ESCEP-Niger), Niamey",
   },
 ];
 
 export const languages = [
-  { badge: 'Usage courant & professionnel', title: 'Français', text: 'Excellent niveau : lu, écrit et parlé.', },
-  { badge: 'Usage technique', title: 'Anglais', text: 'Bon niveau : lu, écrit et parlé.',},
-  { badge: 'Langue locale', title: 'Zarma', text: 'Excellent niveau à l\'oral et en lecture, bon niveau à l\'écrit.', },
-  { badge: 'Langue locale', title: 'Haoussa', text: 'Bon niveau : lu, écrit et parlé.',},
+  { badge: 'Usage courant & professionnel', title: 'Français', text: 'Courant (lu, écrit, parlé).' },
+  { badge: 'Usage technique', title: 'Anglais', text: 'Professionnel et technique (lu, écrit, parlé).' },
+  { badge: 'Langue locale', title: 'Zarma', text: "Langue maternelle (oral et lecture courants, bon écrit)." },
+  { badge: 'Langue locale', title: 'Haoussa', text: 'Courant (lu, écrit, parlé).' },
 ];
