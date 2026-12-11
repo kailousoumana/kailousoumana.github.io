@@ -1,3 +1,4 @@
+@import "@fontsource-variable/inter";
 @import "tailwindcss";
 
 @custom-variant dark (&:where(.dark, .dark *));
@@ -20,9 +21,9 @@
   --green-text: #047857;
   --amber-bg: #fffbeb;
   --amber-text: #b45309;
-  --shadow-card: 0 4px 20px -2px rgba(15, 23, 42, 0.05);
-  --shadow-hover: 0 14px 34px -4px rgba(15, 23, 42, 0.1);
-  --shadow-btn: 0 4px 14px rgba(20, 54, 93, 0.22);
+  --shadow-card: none;
+  --shadow-hover: none;
+  --shadow-btn: none;
   color-scheme: light;
 }
 
@@ -32,21 +33,21 @@
   --card: #131b2e;
   --chip-bg: #19233a;
   --panel: #182238;
-  --brand: #8db4e8;
-  --brand-soft: rgba(141, 180, 232, 0.14);
+  --brand: #67b7e8;
+  --brand-soft: rgba(103, 183, 232, 0.14);
   --on-brand: #0b0f19;
   --ink: #f1f5f9;
   --text: #dbe4f0;
   --muted: #9aaac0;
   --line: rgba(255, 255, 255, 0.10);
-  --line-hover: rgba(141, 180, 232, 0.38);
+  --line-hover: rgba(103, 183, 232, 0.38);
   --green-bg: rgba(16, 185, 129, 0.14);
   --green-text: #34d399;
   --amber-bg: rgba(245, 158, 11, 0.14);
   --amber-text: #fbbf24;
-  --shadow-card: 0 6px 24px -4px rgba(0, 0, 0, 0.45);
-  --shadow-hover: 0 16px 36px -4px rgba(0, 0, 0, 0.65);
-  --shadow-btn: 0 4px 16px rgba(141, 180, 232, 0.22);
+  --shadow-card: none;
+  --shadow-hover: none;
+  --shadow-btn: none;
   color-scheme: dark;
 }
 
@@ -70,7 +71,7 @@
   --color-warn: var(--amber-text);
   --shadow-card: var(--shadow-card);
   --shadow-hover: var(--shadow-hover);
-  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-sans: "Inter Variable", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
 html {
@@ -101,9 +102,9 @@ body {
   .section-soft { @apply py-20 bg-soft border-y border-line; }
 
   .card {
-    @apply rounded-2xl border border-line bg-card shadow-card transition duration-200;
+    @apply rounded-lg border border-line bg-card transition duration-200;
   }
-  .card-hover { @apply hover:border-line-hover hover:shadow-hover hover:-translate-y-0.5; }
+  .card-hover { @apply hover:border-line-hover; }
 
   .tag { @apply inline-block rounded-md px-2.5 py-0.5 text-xs font-bold; }
   .tag-brand { @apply bg-brand-soft text-brand; }
@@ -118,7 +119,7 @@ body {
   .chip-notion { @apply border-dashed bg-transparent font-medium text-muted; }
 
   .btn {
-    @apply inline-flex items-center gap-2 rounded-[10px] px-5 py-3 text-[0.94rem] font-semibold transition duration-200 hover:-translate-y-0.5;
+    @apply inline-flex items-center gap-2 rounded-md px-5 py-3 text-[0.94rem] font-semibold transition duration-200;
   }
   .btn-solid { @apply bg-brand text-on-brand shadow-[var(--shadow-btn)] hover:opacity-90; }
   .btn-outline { @apply border-[1.5px] border-brand/30 bg-bg text-brand hover:bg-soft hover:border-brand; }

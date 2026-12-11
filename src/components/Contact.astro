@@ -6,9 +6,8 @@ import Icon from './Icon.astro';
 const cards = [
   { icon: 'mail', label: 'E-mail', value: site.email, href: `mailto:${site.email}` },
   { icon: 'tel', label: 'Téléphone', value: site.phone, href: site.phoneHref },
-  { icon: 'chat', label: 'WhatsApp', value: site.phone, href: site.whatsapp, external: true },
 ];
-const box = 'flex items-center gap-4 rounded-2xl border border-line bg-card px-6 py-[22px] shadow-card text-body';
+const box = 'flex items-center gap-4 rounded-lg border border-line bg-card px-6 py-[22px] text-body';
 ---
 
 <section id="contact" class="section-soft">
@@ -19,7 +18,7 @@ const box = 'flex items-center gap-4 rounded-2xl border border-line bg-card px-6
       {cards.map((c) => (
         <a
           href={c.href}
-          class={`${box} group transition duration-200 hover:-translate-y-0.5 hover:border-line-hover hover:shadow-hover`}
+          class={`${box} group transition duration-200 hover:border-line-hover`}
           {...(c.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
         >
           <span class="inline-flex h-[46px] w-[46px] shrink-0 items-center justify-center rounded-xl bg-brand-soft text-brand transition group-hover:bg-brand group-hover:text-on-brand">
@@ -37,11 +36,12 @@ const box = 'flex items-center gap-4 rounded-2xl border border-line bg-card px-6
           <Icon name="pin" class="h-[21px] w-[21px]" />
         </span>
         <div>
-          <span class="mb-0.5 block text-[0.76rem] font-semibold uppercase tracking-[0.07em] text-muted">Localisation & Réseaux</span>
+          <span class="mb-0.5 block text-[0.76rem] font-semibold uppercase tracking-[0.07em] text-muted">Localisation, réseaux et WhatsApp</span>
           <strong class="text-[0.98rem] text-ink [overflow-wrap:anywhere]">
             {site.location} /
             <a href={site.linkedin} target="_blank" rel="noopener noreferrer" class="text-brand hover:underline">LinkedIn</a> /
-            <a href={site.github} target="_blank" rel="noopener noreferrer" class="text-brand hover:underline">GitHub</a>
+            <a href={site.github} target="_blank" rel="noopener noreferrer" class="text-brand hover:underline">GitHub</a> /
+            <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" class="text-brand hover:underline">WhatsApp</a>
           </strong>
         </div>
       </div>

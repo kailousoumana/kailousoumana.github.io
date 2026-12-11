@@ -3,7 +3,7 @@ import { site, heroIntro, heroMetrics } from '../data/site';
 import Icon from './Icon.astro';
 ---
 
-<section class="border-b border-line bg-bg py-16 pb-20 [background-image:radial-gradient(circle_at_88%_18%,var(--brand-soft)_0%,transparent_45%)]">
+<section class="border-b border-line bg-bg py-16 pb-20">
   <div class="wrap grid items-center gap-14 lg:grid-cols-[1fr_310px]">
     <div>
       <h1 class="mb-3 text-[clamp(2.3rem,4.6vw,3.35rem)] font-extrabold leading-[1.08] tracking-tight text-ink">{site.name}</h1>
@@ -24,7 +24,7 @@ import Icon from './Icon.astro';
 
       <div class="grid max-w-[600px] gap-3.5 sm:grid-cols-3">
         {heroMetrics.map((m) => (
-          <div class="rounded-xl border border-line bg-soft px-4 py-3">
+          <div class="rounded-md border border-line bg-soft px-4 py-3">
             <strong class="block text-[1.15rem] font-extrabold leading-tight text-brand">{m.value}</strong>
             <span class="text-[0.8rem] text-muted">{m.label}</span>
           </div>
@@ -33,16 +33,18 @@ import Icon from './Icon.astro';
     </div>
 
     <div class="max-w-[290px] lg:max-w-none">
-      <div class="relative rounded-[20px] border border-line bg-card p-3 shadow-hover before:absolute before:-inset-2 before:-z-10 before:rotate-2 before:rounded-[24px] before:bg-gradient-to-br before:from-brand-soft before:to-transparent">
-        <img
-          src="/profil.webp"
-          alt={`Portrait de ${site.name}`}
-          width="399"
-          height="399"
-          fetchpriority="high"
-          decoding="async"
-          class="aspect-[4/4.4] w-full rounded-xl bg-gradient-to-b from-[#eef3f9] to-[#e2eaf4] object-cover object-top dark:from-[#1a253b] dark:to-[#111827]"
-        />
+      <div>
+        <div class="rounded-lg border border-line bg-panel">
+          <img
+            src="/profil.webp"
+            alt={`Portrait de ${site.name}`}
+            width="399"
+            height="399"
+            fetchpriority="high"
+            decoding="async"
+            class="aspect-square w-full rounded-lg object-cover object-top"
+          />
+        </div>
         <div class="flex items-center justify-center gap-2.5 pt-3 text-[0.85rem] font-semibold">
           <a href={site.linkedin} target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-body hover:text-brand" aria-label="LinkedIn">
             <Icon name="linkedin" class="h-[15px] w-[15px] text-brand" /> LinkedIn

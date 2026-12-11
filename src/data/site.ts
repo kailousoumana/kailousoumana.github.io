@@ -3,7 +3,7 @@ export const site = {
   name: 'Soumana Kailou Soumailou',
   initials: 'SK',
   role: 'Ingénieur Logiciel & DevOps',
-  tagline: 'Ingénieur Logiciel & DevOps (Backend, Exploitation, Fintech & IA)',
+  tagline: 'Ingénieur Logiciel & DevOps : Backend, Fintech & IA appliquée',
   location: 'Niamey, Niger',
   employer: 'Dev4Smart',
   email: 'soumailou.kailou@gmail.com',
@@ -28,12 +28,12 @@ export const nav = [
 ];
 
 export const heroIntro =
-    "Ingénieur en génie logiciel (<strong>Master, Bac+5</strong>), j'ai plus de deux ans d'expérience dans le développement et l'exploitation de plateformes en production (fintech, télécoms, systèmes métiers). Je conçois et déploie des architectures backend (<strong>Spring Boot, NestJS, FastAPI, Symfony</strong>) et des interfaces web (<strong>Angular</strong>), avec des pipelines <strong>GitLab CI/CD</strong>, la conteneurisation <strong>Docker</strong> (<strong>Kubernetes</strong> en environnements local et de test), la <strong>supervision des services</strong> et le <strong>déploiement sans interruption</strong>. J'intègre également des briques d'IA (OCR, reconnaissance faciale, détection de vivacité) sur des plateformes actives, dont SmartPay NE.";
+    "Ingénieur en génie logiciel (Master, Bac+5), avec plus de deux ans d'expérience sur des plateformes en production : fintech, télécoms, systèmes métiers. Je conçois des API et des services backend (<strong>Spring Boot, NestJS, FastAPI, Symfony</strong>) et des interfaces <strong>Angular</strong>, puis je les déploie et les supervise (<strong>GitLab CI/CD, Docker</strong>). Chez Dev4Smart, j'ai aussi intégré l'OCR, la reconnaissance faciale et la détection de vivacité à SmartPay NE.";
 
 export const heroMetrics = [
-  { value: '+200 000', label: 'Recharges traitées (SmartPay NE)' },
-  { value: '6 plateformes web', label: 'Déployées en prod (Dev4Smart)' },
-  { value: '13 microservices', label: 'Prototype hors production' },
+  { value: '+200 000', label: 'Recharges traitées sur SmartPay NE (données internes)' },
+  { value: '+100 M FCFA', label: 'Volume transité sur SmartPay NE (données internes)' },
+  { value: '7 solutions', label: 'Déployées en production chez Dev4Smart' },
 ];
 
 export type Project = {
@@ -74,24 +74,24 @@ export const projects: Project[] = [
     links: [{ href: 'https://smartpay.ne', label: 'smartpay.ne' }],
   },
   {
-    category: 'Mobile Money & Microservices',
-    status: 'Prototype, hors production (2026)',
-    statusTone: 'warn',
-    title: 'Plateforme Mobile Money (prototype)',
-    context: 'Prototype proposé par Dev4Smart à un opérateur de télécommunications',
-    role: 'Ingénieur Backend & DevOps',
+    category: 'Facturation normalisée',
+    status: 'En production (2026)',
+    statusTone: 'ok',
+    title: 'Smart Invoice',
+    context: 'Dev4Smart',
+    role: 'Ingénieur Full-Stack',
     description:
-        'Prototype de plateforme de mobile money et de services financiers digitaux organisée en 13 microservices.',
+        'Application de facturation normalisée couplée au boîtier fiscal Eltrade MCF (SeCeF), avec le boîtier en local ou à distance.',
     bullets: [
-      'Cœur financier en <strong>Spring Boot (Java)</strong> avec grand livre en partie double, orchestration en <strong>NestJS</strong> et inférence IA pour la vérification d\'identité en <strong>FastAPI</strong>.',
-      'Événements distribués avec <strong>Kafka</strong> (patron Outbox), migrations <strong>Flyway</strong>, authentification <strong>Keycloak</strong> (OpenID Connect, JWT RS256) et gestion des secrets avec <strong>HashiCorp Vault</strong>.',
-      'Pipeline <strong>GitLab CI/CD</strong> en six étapes (contrôles DevSecOps <strong>Gitleaks</strong> et <strong>Kubeconform</strong>), images Docker immuables et manifestes <strong>Kubernetes (Kustomize, NetworkPolicies)</strong>.',
+      'Application <strong>PHP 8.2 / MySQL</strong> sous <strong>Linux</strong> ; communication avec le boîtier fiscal par un agent HTTP signé <strong>HMAC</strong> et un tunnel <strong>Cloudflare</strong>.',
+      'Alertes automatiques (boîtier hors ligne, certifications bloquées) et journal d\'audit <strong>SHA-256</strong>.',
+      'Tests en CI <strong>GitLab</strong>, kit d\'installation autonome et guides pour utilisateurs non techniques.',
     ],
     stats: [
-      { value: '13', label: 'Microservices' },
-      { value: '6 étapes', label: 'Pipeline CI/CD' },
+      { value: 'SeCeF', label: 'Boîtier fiscal Eltrade MCF' },
+      { value: 'SHA-256', label: "Journal d'audit" },
     ],
-    tech: ['Spring Boot (Java)', 'NestJS', 'FastAPI', 'Apache Kafka', 'PostgreSQL', 'Flyway', 'Keycloak', 'HashiCorp Vault', 'Kubernetes (Kustomize)', 'GitLab CI/CD', 'Docker'],
+    tech: ['PHP 8.2', 'MySQL', 'Linux', 'GitLab CI', 'HMAC', 'Cloudflare Tunnel'],
   },
   {
     category: 'Secteur pastoral & Agritech',
@@ -117,6 +117,27 @@ export const projects: Project[] = [
       { href: 'https://www.dairyedutech.com', label: 'dairyedutech.com' },
     ],
   },
+  {
+    category: 'Mobile Money & Microservices',
+    status: 'Prototype, hors production (2026)',
+    statusTone: 'warn',
+    title: 'Plateforme Mobile Money (prototype)',
+    context: 'Prototype proposé par Dev4Smart à un opérateur de télécommunications',
+    role: 'Ingénieur Backend & DevOps',
+    description:
+        'Prototype de plateforme de mobile money et de services financiers digitaux organisée en 13 microservices.',
+    bullets: [
+      'Cœur financier en <strong>Spring Boot (Java)</strong> avec grand livre en partie double, orchestration en <strong>NestJS</strong> et inférence IA pour la vérification d\'identité en <strong>FastAPI</strong>.',
+      'Événements distribués avec <strong>Kafka</strong> (patron Outbox), migrations <strong>Flyway</strong>, authentification <strong>Keycloak</strong> (OpenID Connect, JWT RS256) et gestion des secrets avec <strong>HashiCorp Vault</strong>.',
+      'Pipeline <strong>GitLab CI/CD</strong> en six étapes (contrôles DevSecOps <strong>Gitleaks</strong> et <strong>Kubeconform</strong>), images Docker immuables et manifestes <strong>Kubernetes (Kustomize, NetworkPolicies)</strong>.',
+    ],
+    stats: [
+      { value: '13', label: 'Microservices' },
+      { value: '6 étapes', label: 'Pipeline CI/CD' },
+    ],
+    tech: ['Spring Boot (Java)', 'NestJS', 'FastAPI', 'Apache Kafka', 'PostgreSQL', 'Flyway', 'Keycloak', 'HashiCorp Vault', 'Kubernetes (Kustomize)', 'GitLab CI/CD', 'Docker'],
+  }
+
 ];
 
 export type OtherProject = {
@@ -209,9 +230,9 @@ export const levelLegend: { level: Level; label: string }[] = [
 export const skills = [
   { icon: 'code', title: 'Backend & API', items: [['Spring Boot (Java)', 'prod'], ['NestJS (TypeScript)', 'prod'], ['FastAPI (Python)', 'prod'], ['Symfony / Twig (PHP)', 'prod'], ['API REST', 'prod']] },
   { icon: 'monitor', title: 'Frontend & Web', items: [['Angular', 'prod'], ['TypeScript', 'prod'], ['RxJS', 'prod'], ['HTML5 / CSS3 / SCSS', 'prod'], ['Bootstrap', 'prod']] },
-  { icon: 'database', title: 'Données & Messagerie', items: [['PostgreSQL', 'prod'], ['MySQL', 'prod'], ['Redis', 'prod'], ['TypeORM', 'prod'], ['Apache Kafka', 'proto'], ['Flyway', 'proto']] },
-  { icon: 'server', title: 'DevOps & Exploitation', items: [['Docker', 'prod'], ['GitLab CI/CD', 'prod'], ['Linux', 'prod'], ['Nginx', 'prod'], ['PM2', 'prod'], ['Git', 'prod'], ['Kubernetes (Kustomize)', 'proto'], ['Gitleaks / Kubeconform', 'proto']] },
-  { icon: 'shield', title: 'Sécurité & Identité', items: [['JWT (RS256)', 'prod'], ['OAuth2 / OpenID Connect', 'prod'], ['RBAC & AES-256', 'prod'], ['Keycloak', 'proto'], ['HashiCorp Vault', 'proto']] },
+  { icon: 'database', title: 'Données & Messagerie', items: [['PostgreSQL', 'prod'], ['MySQL', 'prod'], ['Redis', 'prod'], ['TypeORM', 'prod'], ['RabbitMQ', 'prod'], ['Apache Kafka', 'proto'], ['Flyway', 'proto']] },
+  { icon: 'server', title: 'DevOps & Exploitation', items: [['Docker', 'prod'], ['GitLab CI/CD', 'prod'], ['Linux', 'prod'], ['Bash', 'prod'], ['Nginx', 'prod'], ['PM2', 'prod'], ['Git', 'prod'], ['Kubernetes (Kustomize)', 'proto'], ['Gitleaks / Kubeconform', 'proto']] },
+  { icon: 'shield', title: 'Sécurité & Identité', items: [['JWT (RS256)', 'prod'], ['OAuth2', 'prod'], ['OpenID Connect', 'proto'], ['RBAC & AES-256', 'prod'], ['Keycloak', 'proto'], ['HashiCorp Vault', 'proto']] },
   { icon: 'scan', title: 'IA : OCR & Biométrie', items: [['PaddleOCR', 'prod'], ['InsightFace (ONNX)', 'prod'], ['Tesseract', 'prod'], ['AWS Textract', 'prod'], ['Silent-Face-Anti-Spoofing', 'prod']] },
   { icon: 'check', title: 'Qualité & méthodes', items: [['Tests (JUnit / Mockito, Jest)', 'prod'], ['Revues de code', 'prod'], ['Documentation OpenAPI', 'prod'], ['SOLID & architecture hexagonale', 'prod'], ['Agile / Scrum', 'prod']] },
 ] as { icon: string; title: string; items: [string, Level][] }[];
@@ -232,8 +253,8 @@ export const degrees = [
 ];
 
 export const languages = [
-  { badge: 'Usage courant & professionnel', title: 'Français', text: 'Courant (lu, écrit, parlé).' },
-  { badge: 'Usage technique', title: 'Anglais', text: 'Professionnel et technique (lu, écrit, parlé).' },
-  { badge: 'Langue locale', title: 'Zarma', text: "Langue maternelle (oral et lecture courants, bon écrit)." },
-  { badge: 'Langue locale', title: 'Haoussa', text: 'Courant (lu, écrit, parlé).' },
+  { badge: 'Avancé', title: 'Français', text: 'Langue de travail (lu, écrit, parlé).' },
+  { badge: 'Intermédiaire', title: 'Anglais', text: 'Documentation technique et échanges professionnels (lu, écrit, parlé).' },
+  { badge: 'Langue maternelle', title: 'Zarma', text: 'Oral et lecture avancés, écrit intermédiaire.' },
+  { badge: 'Intermédiaire', title: 'Haoussa', text: 'Lu, écrit, parlé.' },
 ];
